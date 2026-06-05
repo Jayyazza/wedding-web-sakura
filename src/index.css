@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  overflow-x:hidden;
+}
+
+body{
+    background:#fff7fa;
+}
+
+.section-divider{
+    height:120px;
+    background:linear-gradient(
+        to bottom,
+        transparent,
+        rgba(255,192,203,0.2)
+    );
+}
